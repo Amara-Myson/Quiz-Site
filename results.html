@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Portal</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!--ADMIN LOGIN SCREEN-->
+  <section id="adminLoginPage" class="page">
+    <div class="login-box">
+      <h1>Teacher Login</h1>
+      <p>Enter admin password to view results</p>
+
+      <input type="password" id="adminPasswordInput" placeholder="Admin Password">
+      <p id="adminLoginError" class="error" hidden>Incorrect password</p>
+
+      <button id="adminLoginBtn">Login</button>
+      <button id="goStudentBtn" class="end-btn">Back to Student Login</button>
+    </div>
+  </section>
+
+
+  <!--RESULTS TABLE SCREEN-->
+  <section id="resultsPage" class="page" style="display:none;">
+    <div class="results-box">
+      <h2>Submitted Results</h2>
+      <button id="logoutBtn" class="end-btn">Logout</button>
+      <button id="refreshBtn">Refresh</button>
+
+      <table id="resultsTable">
+        <thead>
+          <tr>
+            <th>Student Name</th>
+            <th>Score</th>
+            <th>Time Submitted</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      
+    </div>
+  </section>
+
+  <script src="config.js"></script>
+  <script src="admin.js" type="module"></script>
+</body>
+</html>

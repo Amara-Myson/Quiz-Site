@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!--PAGE 1 — LOGIN SCREEN-->
+  <section id="loginPage" class="page">
+    <div class="login-box">
+      <h1 id="appTitle"></h1>
+      <p id="loginSubtitle"></p>
+
+      <form id="loginForm">
+        <input type="text" id="studentName" placeholder="" required autocomplete="off">
+        <input type="password" id="studentPassword" placeholder="" required>
+        <p id="loginError" class="error" hidden></p>
+        <button type="submit" id="startBtn"></button>
+      </form>
+
+      <!-- Link to admin page -->
+      <p class="admin-link">
+        <a href="results.html">Teacher Login</a>
+      </p>
+    </div>
+  </section>
+
+
+
+  <!--PAGE 2 — EXAM SCREEN-->
+  <section id="examPage" class="page" style="display:none;">
+    <header class="exam-header">
+      <h2>Exam</h2>
+      <div class="exam-controls">
+        <div id="timerDisplay" class="timer"></div>
+        <button id="endSessionBtn" class="end-btn"></button>
+      </div>
+    </header>
+
+    <form id="examForm">
+      <div id="questionsContainer"></div>
+
+      <button type="submit" id="submitBtn"></button>
+    </form>
+  </section>
+
+
+  <script src="config.js"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
